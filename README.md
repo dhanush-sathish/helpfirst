@@ -193,8 +193,20 @@ npx tsx src/runner.ts --visitors=20 --concurrency=2 --start=2101 --seed=42
 
 ## Results & Demo
 
-- **Experiment Results Screenshot:** `<!-- TODO: Add screenshot of Flagsmith experiment results here -->`
-- **Demo Video:** `<!-- TODO: Add demo video link here -->`
+> **Simulated data.** These numbers come from 400 simulated visitors (seeded personas, `--seed=42 --start=3001`), not real users. They show that the experiment pipeline works end to end. The size of the effect comes from the simulator's behavior model, not from real-world behavior.
+
+| Variant | Exposures | Ticket submitted | Delta vs control | 95% credible interval | Win probability |
+|---|---|---|---|---|---|
+| Control (`form_first`) | 191 | 67.0% | baseline | baseline | < 1% |
+| `articles_first` | 209 | 45.5% | -32.2% | [-44.3%, -20.0%] | > 99% |
+
+Secondary signal: 66.4% of rated articles were marked helpful with articles first, versus 51.0% with form first. Zero visitors failed and Flagsmith returned no non-2xx responses.
+
+![Experiment results summary](docs/screenshots/results-summary.png)
+![Variant table](docs/screenshots/results-table.png)
+![Exposures](docs/screenshots/exposures.png)
+
+**Demo video:** <!-- TODO: add demo video link here -->
 
 ---
 
