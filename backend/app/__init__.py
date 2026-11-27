@@ -1,0 +1,1 @@
+"""HelpFirst backend application package."""

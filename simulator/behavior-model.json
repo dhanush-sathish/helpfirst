@@ -1,0 +1,62 @@
+{
+  "delays": {
+    "minMs": 300,
+    "maxMs": 1500,
+    "flushWaitMs": 1500
+  },
+  "personas": {
+    "simple_issue": 0.55,
+    "complex_issue": 0.30,
+    "browser": 0.15
+  },
+  "behaviors": {
+    "simple_issue": {
+      "articles_first": {
+        "minArticles": 1,
+        "maxArticles": 2,
+        "yesAndLeaveProb": 0.65,
+        "noAndTicketProb": 0.15,
+        "directTicketProb": 0.20
+      },
+      "form_first": {
+        "immediateTicketProb": 0.70
+      }
+    },
+    "complex_issue": {
+      "openArticleProb": 0.50,
+      "clickNoIfOpenedProb": 0.70,
+      "submitTicketProb": 0.85
+    },
+    "browser": {
+      "minArticles": 0,
+      "maxArticles": 1,
+      "leaveWithoutTicketProb": 0.90
+    }
+  },
+  "tickets": [
+    {
+      "subject": "Cannot download monthly PDF invoice",
+      "message": "I tried opening Billing > Invoice History, but the PDF download link does not respond."
+    },
+    {
+      "subject": "Password reset email not arriving",
+      "message": "I requested a password reset twice in the last 20 minutes and checked spam, still nothing."
+    },
+    {
+      "subject": "Need to update shipping address on recent order",
+      "message": "My order is still marked Processing and I entered the wrong apartment number."
+    },
+    {
+      "subject": "Two-factor code keeps getting rejected",
+      "message": "My authenticator app codes are failing even though network time is enabled on my phone."
+    },
+    {
+      "subject": "Question about refund timeline",
+      "message": "My return was delivered 8 business days ago and I have not seen the refund on my card yet."
+    },
+    {
+      "subject": "Item arrived with damaged packaging",
+      "message": "One of the items in my shipment is cracked. Could you send a replacement?"
+    }
+  ]
+}

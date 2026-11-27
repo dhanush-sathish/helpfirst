@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+.venv/
+venv/
+
+# Environment variables (keep .env.example tracked)
+.env
+.env.*
+!.env.example
+
+# Build outputs & caches
+dist/
+build/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.tsbuildinfo
+
+# Local databases & simulator outputs
+*.db
+*.sqlite
+simulator/output/
+simulator/output/*.csv
+
+# Logs, OS & IDE files
+logs/
+*.log
+.DS_Store
+.vscode/
+.idea/

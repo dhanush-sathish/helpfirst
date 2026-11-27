@@ -1,0 +1,20 @@
+{
+  "name": "helpfirst-simulator",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "sim": "tsx src/runner.ts",
+    "sim:smoke": "tsx src/runner.ts --visitors=5 --concurrency=1 --start=2001 --seed=42 --headed",
+    "sim:full": "tsx src/runner.ts --visitors=400 --concurrency=4 --start=3001 --seed=42",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "playwright": "^1.50.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.2",
+    "typescript": "~5.7.2"
+  }
+}
