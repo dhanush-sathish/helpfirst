@@ -1,3 +1,5 @@
+![HelpFirst — A/B testing support page layouts with feature flags](docs/screenshots/banner.jpg)
+
 # HelpFirst
 
 **HelpFirst** is a customer-support web application built to run an A/B experiment comparing two support page layouts:
@@ -206,7 +208,7 @@ Secondary signal: 66.4% of rated articles were marked helpful with articles firs
 ![Variant table](docs/screenshots/results-table.png)
 ![Exposures](docs/screenshots/exposures.png)
 
-**Demo video:** <!-- TODO: add demo video link here -->
+**Demo video:** [Watch the HelpFirst Demo on YouTube](https://youtu.be/F33hFTIm0Go?si=V2d0T99mKSv-tmJB)
 
 ---
 

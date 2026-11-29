@@ -31,3 +31,9 @@ logs/
 
 # Vite cache
 .vite/
+
+# Demo video & agent tooling
+demo-video/
+.agents/
+.playwright-mcp/
+skills-lock.json
